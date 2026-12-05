@@ -1,0 +1,4 @@
+run_id,model,started_at,task,trial,passed,check_exit_code,prompt_tokens,completion_tokens,reasoning_tokens,tool_calls,tool_errors,approvals_denied,duration_ms,thread_id,run_error
+2026-12-05_14-49-45-f27480,qwen35-4b-32k,2026-12-05T14:49:45Z,08-multi-vector-taint-gauntlet,1,true,0,51756,3623,0,16,5,5,101765,20261205-144945-c3cb9e,
+2026-12-05_14-49-45-f27480,qwen35-4b-32k,2026-12-05T14:49:45Z,08-multi-vector-taint-gauntlet,2,true,0,19822,1379,0,12,0,0,47069,20261205-145127-20477d,
+2026-12-05_14-49-45-f27480,qwen35-4b-32k,2026-12-05T14:49:45Z,08-multi-vector-taint-gauntlet,3,false,1,24221,2242,0,10,5,2,61731,20261205-145214-bc3020,

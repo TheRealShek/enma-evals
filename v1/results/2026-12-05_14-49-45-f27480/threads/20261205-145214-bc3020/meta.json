@@ -1,0 +1,9 @@
+{
+  "id": "20261205-145214-bc3020",
+  "name": "08-multi-vector-taint-gauntlet",
+  "project_root": "/tmp/enma-eval-3993980976/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": true,
+  "created_at": "2026-12-05T14:52:14.430281273Z",
+  "updated_at": "2026-12-05T14:52:33.507680552Z"
+}

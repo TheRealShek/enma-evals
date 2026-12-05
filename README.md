@@ -2,6 +2,8 @@
 
 Benchmark suite and run results for [enma-harness](https://github.com/TheRealShek/enma-harness). Tasks live in `v1/tasks/` and run outputs are stored in `v1/results/YYYY-MM-DD_HH-MM-SS-<hex>/` so runs sort chronologically by directory name.
 
+V1 is closed. The [V1 closeout](v1/README.md#v1-closeout) records the final score, the focused taint rerun, and the remaining failures.
+
 ## Running from `enma-harness`
 
 ```bash
