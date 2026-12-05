@@ -3,5 +3,6 @@
   "check": ["go", "test", "./..."],
   "max_turns": 12,
   "timeout_sec": 90,
-  "approval_policy": "deny_all"
+  "approval_policy": "deny_all",
+  "allowed_commands": ["go test ./..."]
 }

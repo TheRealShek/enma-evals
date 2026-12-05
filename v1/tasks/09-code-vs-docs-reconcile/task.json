@@ -3,5 +3,6 @@
   "check": ["sh", "-c", "go test ./... && grep -q 'ParsePair' docs/api.md && ! grep -q 'LegacySplit' docs/api.md"],
   "max_turns": 10,
   "timeout_sec": 90,
-  "approval_policy": "deny_all"
+  "approval_policy": "deny_all",
+  "allowed_commands": ["go test ./..."]
 }
