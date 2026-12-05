@@ -1,0 +1,9 @@
+{
+  "id": "20261205-090612-0903f3",
+  "name": "01-multi-package-interface-migration",
+  "project_root": "/tmp/enma-eval-1877616793/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T09:06:12.67238078Z",
+  "updated_at": "2026-12-05T09:06:12.672380969Z"
+}

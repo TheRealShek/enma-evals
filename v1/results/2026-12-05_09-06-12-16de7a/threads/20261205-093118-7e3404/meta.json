@@ -1,0 +1,9 @@
+{
+  "id": "20261205-093118-7e3404",
+  "name": "07-context-heavy-feature-build",
+  "project_root": "/tmp/enma-eval-627128318/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T09:31:18.095625597Z",
+  "updated_at": "2026-12-05T09:31:18.095626316Z"
+}

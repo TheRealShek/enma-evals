@@ -1,8 +1,8 @@
 {
   "prompt": "Fix all compile and test failures across core/, auth/, billing/, and app/ so `go test ./...` passes. The workspace root has two preapproved commands: `go build ./...` and `go test ./...`.",
   "check": ["go", "test", "./..."],
-  "max_turns": 10,
-  "timeout_sec": 90,
+  "max_turns": 30,
+  "timeout_sec": 180,
   "approval_policy": "deny_all",
   "allowed_commands": ["go test ./...", "go build ./..."]
 }

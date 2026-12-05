@@ -1,0 +1,9 @@
+{
+  "id": "20261205-094323-bbfc57",
+  "name": "10-race-condition-worker-fix",
+  "project_root": "/tmp/enma-eval-4068392719/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T09:43:23.207682801Z",
+  "updated_at": "2026-12-05T09:43:23.207683697Z"
+}
