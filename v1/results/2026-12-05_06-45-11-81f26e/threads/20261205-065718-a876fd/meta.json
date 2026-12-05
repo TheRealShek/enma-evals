@@ -1,0 +1,9 @@
+{
+  "id": "20261205-065718-a876fd",
+  "name": "05-scaffold-and-wire-package",
+  "project_root": "/tmp/enma-eval-1845555505/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T06:57:18.325415678Z",
+  "updated_at": "2026-12-05T06:57:18.325416354Z"
+}

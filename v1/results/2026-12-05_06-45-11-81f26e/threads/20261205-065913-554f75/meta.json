@@ -1,0 +1,9 @@
+{
+  "id": "20261205-065913-554f75",
+  "name": "06-cascading-build-triage",
+  "project_root": "/tmp/enma-eval-1430581848/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T06:59:13.180522204Z",
+  "updated_at": "2026-12-05T06:59:13.180523069Z"
+}

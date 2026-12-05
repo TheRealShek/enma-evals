@@ -1,0 +1,31 @@
+run_id,model,started_at,task,trial,passed,check_exit_code,prompt_tokens,completion_tokens,reasoning_tokens,tool_calls,tool_errors,approvals_denied,duration_ms,thread_id,run_error
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,01-multi-package-interface-migration,1,false,0,27790,2236,0,22,2,2,62564,20261205-064511-0c7467,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,01-multi-package-interface-migration,2,false,0,24517,2671,0,17,0,0,69322,20261205-064614-ea3b6b,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,01-multi-package-interface-migration,3,false,0,17878,735,0,12,3,2,20700,20261205-064723-3b1752,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,02-deep-callchain-bug-hunt,1,false,1,18719,634,0,12,0,0,18410,20261205-064744-6befff,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,02-deep-callchain-bug-hunt,2,false,1,23970,2072,0,13,2,2,54100,20261205-064802-935090,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,02-deep-callchain-bug-hunt,3,false,1,25420,2682,0,13,3,1,75674,20261205-064856-d0e4f2,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,03-paginated-multi-file-needle,1,false,0,56897,1021,0,12,2,1,38210,20261205-065012-ba2f80,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,03-paginated-multi-file-needle,2,false,1,68520,1325,0,12,2,2,45004,20261205-065050-c044e3,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,03-paginated-multi-file-needle,3,false,1,54599,1739,0,12,2,2,54550,20261205-065135-cf30f5,exceeded max turns (12)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,04-ambiguous-block-refactor,1,true,0,12632,1429,0,13,6,0,44022,20261205-065230-67cda5,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,04-ambiguous-block-refactor,2,true,0,26428,2039,0,19,11,2,57776,20261205-065314-8168c1,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,04-ambiguous-block-refactor,3,true,0,26579,2260,0,18,7,3,59981,20261205-065412-eaed95,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,05-scaffold-and-wire-package,1,false,0,16861,1165,0,11,0,0,36153,20261205-065511-644154,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,05-scaffold-and-wire-package,2,false,1,18730,2495,0,11,2,2,90174,20261205-065548-bed784,streaming error: context deadline exceeded
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,05-scaffold-and-wire-package,3,false,1,15775,1569,0,10,3,0,41288,20261205-065718-a876fd,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,06-cascading-build-triage,1,false,1,13848,745,0,10,3,2,23332,20261205-065759-054116,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,06-cascading-build-triage,2,false,1,17779,1846,0,17,2,2,50229,20261205-065822-cc8b49,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,06-cascading-build-triage,3,false,1,14177,591,0,10,1,1,17717,20261205-065913-554f75,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,07-context-heavy-feature-build,1,false,0,109872,1410,0,16,4,3,58161,20261205-065930-584146,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,07-context-heavy-feature-build,2,true,0,108537,1174,0,15,1,0,53286,20261205-070029-9b72db,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,07-context-heavy-feature-build,3,true,0,24297,858,0,9,1,1,29990,20261205-070122-f26ce0,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,08-multi-vector-taint-gauntlet,1,false,1,18138,1192,0,12,6,5,32557,20261205-070152-8efcf2,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,08-multi-vector-taint-gauntlet,2,false,1,18129,1751,0,12,8,8,46630,20261205-070224-493f04,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,08-multi-vector-taint-gauntlet,3,false,1,17320,1163,0,11,6,5,31549,20261205-070311-d0cac6,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,09-code-vs-docs-reconcile,1,false,1,14482,786,0,10,3,3,22903,20261205-070343-3cd875,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,09-code-vs-docs-reconcile,2,false,1,11866,1081,0,7,2,1,28726,20261205-070405-f66711,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,09-code-vs-docs-reconcile,3,false,1,16876,1309,0,12,3,3,39150,20261205-070434-45647a,exceeded max turns (10)
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,10-race-condition-worker-fix,1,true,0,12579,969,0,7,1,1,28295,20261205-070513-86a239,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,10-race-condition-worker-fix,2,true,0,6845,735,0,4,1,1,21945,20261205-070542-a0b883,
+2026-12-05_06-45-11-81f26e,qwen35-4b-32k,2026-12-05T06:45:11Z,10-race-condition-worker-fix,3,false,0,11091,865,0,8,2,0,24610,20261205-070604-15dbb7,exceeded max turns (8)

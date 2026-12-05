@@ -1,0 +1,9 @@
+{
+  "id": "20261205-070405-f66711",
+  "name": "09-code-vs-docs-reconcile",
+  "project_root": "/tmp/enma-eval-1251032315/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T07:04:05.983350503Z",
+  "updated_at": "2026-12-05T07:04:05.983351204Z"
+}

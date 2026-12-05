@@ -1,0 +1,9 @@
+{
+  "id": "20261205-064744-6befff",
+  "name": "02-deep-callchain-bug-hunt",
+  "project_root": "/tmp/enma-eval-2175171475/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T06:47:44.24955628Z",
+  "updated_at": "2026-12-05T06:47:44.249556848Z"
+}
