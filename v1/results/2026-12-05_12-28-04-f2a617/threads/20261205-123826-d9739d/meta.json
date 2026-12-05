@@ -1,0 +1,9 @@
+{
+  "id": "20261205-123826-d9739d",
+  "name": "03-paginated-multi-file-needle",
+  "project_root": "/tmp/enma-eval-3603603624/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T12:38:26.533859068Z",
+  "updated_at": "2026-12-05T12:38:26.533860593Z"
+}

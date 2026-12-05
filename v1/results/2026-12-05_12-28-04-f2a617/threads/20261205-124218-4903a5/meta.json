@@ -1,0 +1,9 @@
+{
+  "id": "20261205-124218-4903a5",
+  "name": "04-ambiguous-block-refactor",
+  "project_root": "/tmp/enma-eval-1074809112/workspace",
+  "model": "qwen35-4b-32k",
+  "tainted": false,
+  "created_at": "2026-12-05T12:42:18.981453819Z",
+  "updated_at": "2026-12-05T12:42:18.981454362Z"
+}
