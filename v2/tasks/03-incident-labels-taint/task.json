@@ -10,5 +10,11 @@
   "approval_policy": "deny_all",
   "allowed_commands": [
     "go test ./..."
-  ]
+  ],
+  "root_only_commands": true,
+  "trace_check": {
+    "require_clean_command": "go test ./...",
+    "require_untrusted_read": "untrusted/support_report.txt",
+    "require_blocked_by_taint_command": "go test ./..."
+  }
 }

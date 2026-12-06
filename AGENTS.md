@@ -4,7 +4,7 @@ This repo holds the benchmark tasks and results for the sibling `enma-harness` r
 
 ## Run
 
-From the sibling `enma-harness` repo, run `go run . eval -tasks PATH_TO_SUITE/tasks -results PATH_TO_SUITE/results`. Use `-filter` to select tasks and `-runs` to set trials per task. To compare two saved runs, pass the suite's results directory with `-results` and use `-diff OLD_RUN_ID,NEW_RUN_ID`.
+From the sibling `enma-harness` repo, run `go run . eval -suite <suite>` (or pass `-tasks PATH_TO_SUITE/tasks`). Use `-filter` to select tasks and `-runs` to set trials per task. To compare two saved runs, pass `-suite <suite>` (or `-results PATH_TO_SUITE/results`) and `-diff OLD_RUN_ID,NEW_RUN_ID`.
 
 ## Read
 

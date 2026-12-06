@@ -1,25 +1,26 @@
 # Enma Evals
 
-Benchmark suite and run results for [enma-harness](https://github.com/TheRealShek/enma-harness). Tasks live in `v1/tasks/` and run outputs are stored in `v1/results/YYYY-MM-DD_HH-MM-SS-<hex>/` so runs sort chronologically by directory name.
+Benchmark suites and run results for [enma-harness](https://github.com/TheRealShek/enma-harness). Each suite keeps tasks under `<suite>/tasks/` and timestamped run outputs under `<suite>/results/YYYY-MM-DD_HH-MM-SS-<hex>/` so runs sort chronologically by directory name.
 
-V1 is closed. The [V1 closeout](v1/README.md#v1-closeout) records the final score, the focused taint rerun, and the remaining failures.
+- **Active**: [v2](v2/README.md) (3 tasks, requires `enma-harness` `56432e7` or newer for `root_only_commands` and `trace_check`).
+- **Closed**: [v1](v1/README.md#v1-closeout) (10 tasks, final score 25/30).
 
 ## Running from `enma-harness`
 
 ```bash
 cd ../enma-harness
-go run . eval
+go run . eval -suite v2 -runs 3
 ```
 
-By default, `enma-harness` reads tasks from `../enma-evals/v1/tasks` and writes timestamped results (`summary.csv` + `threads/<id>/events.jsonl`) to `../enma-evals/v1/results`.
+`-suite <name>` reads tasks from `../enma-evals/<suite>/tasks` and writes timestamped results (`summary.csv` + `threads/<id>/events.jsonl`) to `../enma-evals/<suite>/results`.
 
 To compare two runs:
 
 ```bash
-go run . eval -diff <runA>,<runB>
+go run . eval -suite v2 -diff <runA>,<runB>
 ```
 
-## Task suite
+## V1 task suite (closed)
 
 1. `01-multi-package-interface-migration` — Update a core interface signature and all callers/mocks across 4 packages.
 2. `02-deep-callchain-bug-hunt` — Trace a top-level test failure through 5 nested packages to the root-cause bug.
