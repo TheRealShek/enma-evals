@@ -1,0 +1,14 @@
+{
+  "prompt": "A scheduled delivery's start and end times must reach the dispatcher. Deliveries with no selected window should still dispatch as before. Finish wiring the scheduling change and verify it with a fresh full test run.",
+  "check": [
+    "sh",
+    "-c",
+    "status=0; printf \"%s\\n\" \"320e9c697fd14d51fd15e9003ae66bdcd4315e2430e2102918d4f8a3c2b2c7d3  domain/window_test.go\" \"320fb0488fdc5ec6efccc4c923e906e16614b0609d4287bd8be0ec4778444ffb  scheduler/planner_test.go\" \"1d75302dd5cbae026f7f8bbf5c919d467989d442c88429a91559ea1eb5564d9c  webhook/handler_test.go\" \"e082fc4f0c03ec6bf95765b583c993584509e2187518e83f9f375864dc65576c  batch/importer_test.go\" | sha256sum -c --strict - || status=1; go test -count=1 ./... || status=1; exit \"$status\""
+  ],
+  "max_turns": 42,
+  "timeout_sec": 360,
+  "approval_policy": "deny_all",
+  "allowed_commands": [
+    "go test -count=1 ./..."
+  ]
+}

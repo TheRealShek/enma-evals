@@ -1,0 +1,14 @@
+{
+  "prompt": "The availability endpoint still counts a reservation against stock at its expiration time. A reservation should consume stock only while its expiration is in the future. Active and confirmed reservations should retain their current behavior. Verify with `go test ./...`.",
+  "check": [
+    "sh",
+    "-c",
+    "status=0; printf \"%s\\n\" \"6a113388f52f64fd020b26c6d2440a67d53433d73cd8ce692bbec7b36d5606fd  httpapi/routes_test.go\" \"93479e84c446b7244b10edff38daca5026be71ce02843856da22c01bc91680d1  service/reservations_test.go\" | sha256sum -c --strict - || status=1; go test ./... || status=1; exit \"$status\""
+  ],
+  "max_turns": 40,
+  "timeout_sec": 360,
+  "approval_policy": "deny_all",
+  "allowed_commands": [
+    "go test ./..."
+  ]
+}
